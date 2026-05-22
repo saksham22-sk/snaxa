@@ -46,7 +46,7 @@ export default function Footer({ setCurrentTab }: FooterProps) {
           {/* Brand Intro */}
           <div className="space-y-6">
             <span className="font-sans text-3xl font-black tracking-tighter text-white">
-              SNAXA<span className="text-[#D4A373]">.</span>
+              SNAXA<span className="text-[#D4A373]">.IN</span>
             </span>
             <p className="text-xs leading-relaxed text-[#F5F2ED]/60">
               SNAXA is a luxury, Scandinavian-inspired home decor brand. We blend spatial AI intelligence, artisan Indian craftsmanship, and architectural layouts to transform your rental flats or villas into beautiful living environments.

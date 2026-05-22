@@ -40,7 +40,7 @@ export default function Header({
           className="flex cursor-pointer items-center space-x-2"
         >
           <span className="font-sans text-2xl font-black tracking-tighter text-[#1A1A1A]">
-            SNAXA<span className="text-[#D4A373]">.</span>
+            SNAXA<span className="text-[#D4A373]">.IN</span>
           </span>
           <span className="hidden rounded-full bg-[#D4A373]/15 px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-widest text-[#D4A373] md:inline-block">
             AI Studio

@@ -1,0 +1,6 @@
+{
+  "name": "SNAXA",
+  "description": "A premium, AI-powered home decor recommendation website, e-commerce store, and interior design inspiration platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
